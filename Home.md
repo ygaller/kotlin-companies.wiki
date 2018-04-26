@@ -12,5 +12,5 @@ You can mark the company with a badge to denote the Kotlin flavor:
 
 [Server]: https://vectr.com/ygaller/e5RSq02hy.svg?width=39&height=13&select=e5RSq02hypage0
 [Android]: https://vectr.com/ygaller/b2uYlbG5mz.svg?width=39&height=13&select=b2uYlbG5mzpage0
-[JS]: https://dummyimage.com/60x20/f37735/eeeeee.png&text=JS
+[JS]: https://vectr.com/ygaller/e5RSq02hy.svg?width=60&height=20&select=e5RSq02hypage0
 [Native]: https://dummyimage.com/60x20/d11141/eeeeee.png&text=Native
