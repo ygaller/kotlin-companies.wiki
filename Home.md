@@ -11,6 +11,6 @@ You can mark the company with a badge to denote the Kotlin flavor:
 - [Next Insurance](http://next-insurance.com) ![Server]
 
 [Server]: https://vectr.com/ygaller/b2uYlbG5mz.png?width=39&height=13&select=b2uYlbG5mzpage0
-[Android]: https://dummyimage.com/60x20/00b159/eeeeee.png&text=Android
+[Android]: https://vectr.com/ygaller/b2uYlbG5mz.png?width=39&height=13&select=b2uYlbG5mzpage0
 [JS]: https://dummyimage.com/60x20/f37735/eeeeee.png&text=JS
 [Native]: https://dummyimage.com/60x20/d11141/eeeeee.png&text=Native
