@@ -8,6 +8,7 @@ You can mark the company with a badge to denote the Kotlin flavor:
 
 ## Israel
 | Company | Server | Android | JS | Native |
+|-|-|-|-|-|
 | [Next Insurance](http://next-insurance.com) | ![Server] | | | |
 | | |
 
