@@ -1,3 +1,5 @@
+# Companies using Kotlin by country
+
 I thought it would be interesting to see which companies use Kotlin in which countries and for what purpose. Feel free to add companies that may be missing.
 
 You can mark the company with a badge to denote the Kotlin flavor:
