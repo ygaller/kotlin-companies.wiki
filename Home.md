@@ -7,10 +7,13 @@ You can mark the company with a badge to denote the Kotlin flavor:
 ![Server] ![Android] ![JS] ![Native]
 
 ## Israel
+| | |
+|-|-|
+| | |
 
 - [Next Insurance](http://next-insurance.com) ![Server]
 
 [Server]: https://vectr.com/ygaller/h6Y89At8lM.svg?width=39&height=13&select=h6Y89At8lMpage0
 [Android]: https://vectr.com/ygaller/b2uYlbG5mz.svg?width=39&height=13&select=b2uYlbG5mzpage0
 [JS]: https://vectr.com/ygaller/e5RSq02hy.svg?width=39&height=13&select=e5RSq02hypage0
-[Native]: https://dummyimage.com/60x20/d11141/eeeeee.png&text=Native
+[Native]: https://vectr.com/ygaller/bFlbAo6JJ.svg?width=39&height=13&select=bFlbAo6JJpage0
