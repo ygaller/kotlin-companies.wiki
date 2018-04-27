@@ -15,6 +15,9 @@ You can mark the company with a badge to denote the Kotlin flavor:
 | [Puls](https://puls.com/) | | ![Android]
 | [Logz.io](https://logz.io/) | ![Server]
 | [Outbrain](https://www.outbrain.com/) | ![Server]
+| [Fiverr](https://www.fiverr.com/) | | ![Android]
+| [Citi](https://www.citigroup.com/citi/) | | ![Android]
+| [Houzz](https://www.houzz.com/) | | ![Android]
 
 ## Russia
 | Company | Server | Android | JS | Native |
