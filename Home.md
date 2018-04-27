@@ -13,6 +13,7 @@ You can mark the company with a badge to denote the Kotlin flavor:
 | [Bizzabo](https://www.bizzabo.com)
 | [any.do](https://www.any.do/)
 | [Puls](https://puls.com/) | | ![Android]
+| [Logz.io](https://logz.io/) | ![Server]
 
 ## Russia
 | Company | Server | Android | JS | Native |
