@@ -22,7 +22,7 @@ You can mark the company with a badge to denote the Kotlin flavor:
 ## United States
 | Company | Server | Android | JS | Native |
 |-|-|-|-|-|
-| | | | | |
+| [Uber](https://www.uber.com) | | | | |
 | | | | | | 
 | | | | | |
 
