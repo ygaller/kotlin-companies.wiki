@@ -10,7 +10,7 @@ You can mark the company with a badge to denote the Kotlin flavor:
 | Company | Server | Android | JS | Native |
 |-|-|-|-|-|
 | [Next Insurance](http://next-insurance.com) | ![Server] | | | |
-| | | | | |
+| [Bizzabo](https://www.bizzabo.com) | | | | |
 
 ## United States
 | Company | Server | Android | JS | Native |
