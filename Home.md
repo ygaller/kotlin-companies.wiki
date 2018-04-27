@@ -17,6 +17,7 @@ You can mark the company with a badge to denote the Kotlin flavor:
 |-|-|-|-|-|
 | | | | | |
 | | | | | | 
+| | | | | |
 
 [Server]: https://vectr.com/ygaller/h6Y89At8lM.svg?width=39&height=13&select=h6Y89At8lMpage0
 [Android]: https://vectr.com/ygaller/b2uYlbG5mz.svg?width=39&height=13&select=b2uYlbG5mzpage0
