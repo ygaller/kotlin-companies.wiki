@@ -14,6 +14,11 @@ You can mark the company with a badge to denote the Kotlin flavor:
 | [any.do](https://www.any.do/)
 | [Puls](https://puls.com/) | | ![Android]
 
+## Russia
+| Company | Server | Android | JS | Native |
+|-|-|-|-|-|
+| [Reedy](https://play.google.com/store/apps/details?id=azagroup.reedy&hl=en_US) | | | | |
+
 ## United States
 | Company | Server | Android | JS | Native |
 |-|-|-|-|-|
