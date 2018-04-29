@@ -9,6 +9,7 @@ You can mark the company with a badge to denote the Kotlin flavor:
 ## Israel
 | Company | Server | Android | JS | Native |
 |-|-|-|-|-|
+| [EarlySense](https://www.earlysense.com/) | | ![Android]
 | [Next Insurance](http://next-insurance.com) | ![Server] 
 | [Bizzabo](https://www.bizzabo.com) | ![Server]
 | [any.do](https://www.any.do/)
@@ -18,7 +19,6 @@ You can mark the company with a badge to denote the Kotlin flavor:
 | [Fiverr](https://www.fiverr.com/) | | ![Android]
 | [Citi](https://www.citigroup.com/citi/) | | ![Android]
 | [Houzz](https://www.houzz.com/) | | ![Android]
-| [EarlySense](https://www.earlysense.com/) | | ![Android]
 
 ## Russia
 | Company | Server | Android | JS | Native |
