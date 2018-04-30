@@ -19,6 +19,7 @@ You can mark the company with a badge to denote the Kotlin flavor:
 | [Fiverr](https://www.fiverr.com/) | | ![Android]
 | [Citi](https://www.citigroup.com/citi/) | | ![Android]
 | [Houzz](https://www.houzz.com/) | | ![Android]
+| [SweetInn](https://www.sweetinn.com/) | | ![Android]
 
 ## Russia
 | Company | Server | Android | JS | Native |
