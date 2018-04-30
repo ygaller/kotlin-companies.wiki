@@ -25,6 +25,7 @@ You can mark the company with a badge to denote the Kotlin flavor:
 | [Citi](https://www.citigroup.com/citi/) | | ![Android]
 | [Houzz](https://www.houzz.com/) | | ![Android]
 | [SweetInn](https://www.sweetinn.com/) | | ![Android]
+| [Package.ai](https://www.package.ai) | ![Server]
 
 ## Netherlands
 | Company | Server | Android | JS | Native |
