@@ -6,6 +6,11 @@ You can mark the company with a badge to denote the Kotlin flavor:
 
 ![Server] ![Android] ![JS] ![Native]
 
+## Brasil
+| Company | Server | Android | JS | Native |
+|-|-|-|-|-|
+| [Zup I.T.](https://www.zup.com.br/) | ![Server] |
+
 ## Canada
 | Company | Server | Android | JS | Native |
 |-|-|-|-|-|
