@@ -31,6 +31,12 @@ You can mark the company with a badge to denote the Kotlin flavor:
 | [Houzz](https://www.houzz.com/) | | ![Android]
 | [SweetInn](https://www.sweetinn.com/) | | ![Android]
 | [Package.ai](https://www.package.ai) | ![Server]
+| [Gett](https://www.gett.com/) | | ![Android]
+
+## Belarus
+| Company | Server | Android | JS | Native |
+|-|-|-|-|-|
+| [Juno](https://gojuno.com/) | | ![Android]
 
 ## Netherlands
 | Company | Server | Android | JS | Native |
