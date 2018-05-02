@@ -16,6 +16,11 @@ You can mark the company with a badge to denote the Kotlin flavor:
 |-|-|-|-|-|
 | [reDock](https://www.redock.com/) | ![Server] |
 
+## India
+| Company | Server | Android | JS | Native |
+|-|-|-|-|-|
+| [UrbanClap](https://www.urbanclap.com/) | | ![Android]
+
 ## Israel
 | Company | Server | Android | JS | Native |
 |-|-|-|-|-|
