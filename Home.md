@@ -21,6 +21,11 @@ You can mark the company with a badge to denote the Kotlin flavor:
 |-|-|-|-|-|
 | [Wizbii](https://www.wizbii.com/) | ![Server] | ![Android]
 
+## Germany
+| Company | Server | Android | JS | Native |
+|-|-|-|-|-|
+| [N26](https://n26.com/) | ![Server]
+
 ## India
 | Company | Server | Android | JS | Native |
 |-|-|-|-|-|
