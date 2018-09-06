@@ -48,6 +48,7 @@ You can mark the company with a badge to denote the Kotlin flavor:
 | [Package.ai](https://www.package.ai) | ![Server]
 | [Gett](https://www.gett.com/) | | ![Android]
 | [Totango](https://www.totango.com) | ![Server]
+| [Wix.com](https://wix.com/) | | ![Android]
 
 ## Belarus
 | Company | Server | Android | JS | Native |
