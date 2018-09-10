@@ -1,9 +1,9 @@
 ## Egypt
 | Company | Server | Android | JS | Native |
 |-|-|-|-|-|
-| [Nagwa](https://www.nagwa.com) | |![Android]
-| [e-masary](http://www.e-masary.com) | | ![Android]
-| [algorithmz](https://www.algorithmz.net) | | ![Android]
-| [ntgclarity](http://ntgclarity.com) | ![Server] | ![Android]
-| [bayt.com](https://www.bayt.com) | ![Server] | ![Android]
-| [ebtikar-it](http://ebtikar-it.com) | | ![Android]
+| [Nagwa](https://www.nagwa.com) | | ![Android]
+| [e-masary](http://www.e-masary.com) | ![Server] 
+| [algorithmz](https://www.algorithmz.net) | ![Server]
+| [ntgclarity](http://ntgclarity.com)
+| [bayt.com](https://www.bayt.com) | | ![Android]
+| [ebtikar-it](http://ebtikar-it.com) | ![Server]
