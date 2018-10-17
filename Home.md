@@ -25,6 +25,9 @@ You can mark the company with a badge to denote the Kotlin flavor:
 | Company | Server | Android | JS | Native |
 |-|-|-|-|-|
 | [N26](https://n26.com/) | ![Server]
+| [OLX](https://tech.olx.com/tagged/kotlin) | ![Server]
+| [MyTaxi](https://us.mytaxi.com/index.html) | ![Server]
+
 
 ## India
 | Company | Server | Android | JS | Native |
