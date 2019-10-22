@@ -69,6 +69,11 @@ You can mark the company with a badge to denote the Kotlin flavor:
 |-|-|-|-|-|
 | [Reedy](https://play.google.com/store/apps/details?id=azagroup.reedy&hl=en_US) | | | | |
 
+## United Kingdom
+| Company | Server | Android | JS | Native |
+|-|-|-|-|-|
+| [Springer Nature](https://www.springernature.com) | ![Server] |
+
 ## United States
 | Company | Server | Android | JS | Native |
 |-|-|-|-|-|
