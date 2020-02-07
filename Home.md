@@ -34,6 +34,14 @@ You can mark the company with a badge to denote the Kotlin flavor:
 |-|-|-|-|-|
 | [UrbanClap](https://www.urbanclap.com/) | | ![Android]
 
+## Ireland
+| Company | Server | Android | JS | Native |
+|-|-|-|-|-|
+| [Toast](https://pos.toasttab.com/) | ![Server] | ![Android]
+| [Teckro](https://teckro.com/) | ![Server] |
+| [Fiserv](https://www.fiserv.com/) | ![Server] |
+| [Workday](https://www.workday.com/) | | ![Android]
+
 ## Israel
 | Company | Server | Android | JS | Native |
 |-|-|-|-|-|
@@ -81,6 +89,7 @@ You can mark the company with a badge to denote the Kotlin flavor:
 | [Pinterest](https://www.pinterest.com/) | | | | | 
 | [Evernote](https://evernote.com/) | | | | |
 | [Coursera](https://www.coursera.org/)
+| [Toast](https://pos.toasttab.com/) | ![Server] | ![Android]
 | [Trello](https://trello.com/)
 
 [Server]: https://vectr.com/ygaller/h6Y89At8lM.svg?width=39&height=13&select=h6Y89At8lMpage0
