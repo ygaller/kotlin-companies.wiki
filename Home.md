@@ -61,6 +61,7 @@ You can mark the company with a badge to denote the Kotlin flavor:
 | [Totango](https://www.totango.com) | ![Server]
 | [Wix.com](https://wix.com/) | | ![Android]
 | [Pepper](https://www.pepper.co.il/) | | ![Android]
+| [Endor](https://www.endor.com/) | ![Server]
 
 ## Belarus
 | Company | Server | Android | JS | Native |
